@@ -1,0 +1,117 @@
+    :root {
+    --color-background: hsl(216, 12%, 8%);
+    --color-background-card: hsl(213, 19%, 18%);
+    --white: hsl(0, 100%, 100%);
+    --color-paragraph: hsl(217, 12%, 63%);
+    --buttons:  hsl(214, 19%, 22%);
+    --submit: hsl(25, 97%, 53%);
+    --election-thanks: hsl(25, 79%, 39%);
+    --black: rgb(0, 0, 0);
+}
+h1,h2, p {
+    font-family: "Overpass", serif;
+}
+body {
+    background-color: var(--color-background);
+}
+main {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.cards {
+    background-color: var(--color-background-card);
+    width: 22rem;
+    height: 100%;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+img {
+    background: var(--buttons);
+    padding: 0.9rem;
+    border-radius: 2rem;
+    margin: 1rem 0;
+}
+.card-question {
+    opacity: 1;
+}
+.card_main {
+    & .card-question_title {
+        color: var(--white);
+        font-size: 1.7rem;
+    }
+    & .card-question_paragraph {
+        color: var(--color-paragraph);
+        font-size: 0.938rem;
+        line-height: 1.5rem;
+    }
+}
+.button_action {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0;
+}
+.actions {
+    background-color: var(--buttons);
+    color: var(--color-paragraph);
+    border: none;
+    padding: 1.2rem 1.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    &:hover {
+        background-color: var(--submit);
+        color: var(--black);
+    }
+}
+.submit {
+    background-color: var(--submit);
+    border: none;
+    border-radius: 2rem;
+    width: 100%;
+    height: 2.5rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    &:hover {
+        background-color: var(--white);
+    }
+}
+
+
+
+.active {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+
+.card-thankYou {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    text-align: center;
+    width: 22.4rem;
+
+    & h2 {
+        color: var(--white);
+    }
+    & p {
+        color: var(--color-paragraph);
+    }
+}
+h3 {
+    color: var(--election-thanks);
+    background-color: var(--buttons);
+    padding: 0.2rem 1rem;
+    border-radius: 1rem;
+    width: 60%;
+    margin: 1.9rem auto 2.7rem;;
+}
+.img-thank {
+    background: none;
+    width: 56%;
+    margin: 0;
+    padding: 0;
+}
